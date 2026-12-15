@@ -124,4 +124,4 @@ Pontos importantes:
 
 ## Licença
 
-Projeto pessoal. Defina uma licença (por exemplo, MIT) caso decida publicar o código.
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
